@@ -1,0 +1,11 @@
+org: danganhsang09
+app: lms-serverless-functions
+service: lms-serverless-functions
+
+provider:
+  name: aws
+  runtime: go1.x
+  profile: ${env:ENVIRONMENT}
+  stackName: lms-serverless-functions
+
+functions:
